@@ -27,7 +27,7 @@ HTML, CSS y JavaScript, sin librerías externas.
 
 ## Condiciones de uso
 
-Copyright (c) 2026 DFX
+© DFX 2026
 
 No se permite copiar, modificar, distribuir ni utilizar el código o los gráficos sin autorización previa y por escrito del autor. Consulta las [condiciones completas](LICENSE).
 
