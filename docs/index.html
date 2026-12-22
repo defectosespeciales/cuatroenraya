@@ -1,4 +1,17 @@
 <!DOCTYPE html>
+<!--
+    Cuatro en Raya — Humano vs. IA
+    Copyright (C) 2026 DFX
+    SPDX-License-Identifier: GPL-3.0-only
+
+    Este programa es software libre: puedes redistribuirlo y modificarlo según
+    los términos de la versión 3 de la Licencia Pública General de GNU.
+    Se distribuye SIN NINGUNA GARANTÍA. Texto completo:
+    https://www.gnu.org/licenses/gpl-3.0.html
+
+    Los gráficos (4xrayarrss.png y favicon.ico) tienen licencia CC BY-NC 4.0:
+    https://creativecommons.org/licenses/by-nc/4.0/deed.es
+-->
 <html lang="es">
 <head>
     <meta charset="UTF-8">
@@ -363,6 +376,17 @@
             font-style: italic;
         }
 
+        .licencia {
+            margin-top: 25px;
+            color: #fff;
+            font-size: 0.8rem;
+            text-align: center;
+        }
+
+        .licencia a {
+            color: inherit;
+        }
+
         @media (max-width: 600px) {
             .board {
                 grid-template-columns: repeat(7, 45px);
@@ -412,6 +436,10 @@
         <button class="btn-secondary" onclick="game.showSettings()">⚙️ Configuración</button>
         <button class="btn-start-selector" onclick="game.toggleStarter()">👤/🤖 Cambiar Inicio</button>
     </div>
+
+    <footer class="licencia">
+        DFX · Código <a href="https://github.com/defectosespeciales/cuatroenraya/blob/main/LICENSE" target="_blank" rel="noopener">GPL-3.0</a> · Gráficos <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" target="_blank" rel="license noopener">CC BY-NC 4.0</a>
+    </footer>
 
     <div class="modal" id="result-modal">
         <div class="modal-content">
