@@ -25,11 +25,11 @@ La IA usa el algoritmo minimax con poda alfa-beta: simula las jugadas posibles d
 
 HTML, CSS y JavaScript, sin librerías externas.
 
-## Derechos de autor
+## Condiciones de uso
 
-Autor: DFX
+Copyright (c) 2026 DFX
 
-© 2026 DFX. Todos los derechos reservados. Consulta el [aviso completo](LICENSE).
+No se permite copiar, modificar, distribuir ni utilizar el código o los gráficos sin autorización previa y por escrito del autor. Consulta las [condiciones completas](LICENSE).
 
 La tipografía [Fredoka](https://fonts.google.com/specimen/Fredoka) se carga desde Google Fonts, no forma parte de este repositorio y mantiene su propia licencia.
 
