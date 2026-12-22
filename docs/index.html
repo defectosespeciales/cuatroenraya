@@ -11,7 +11,7 @@
     <!-- Open Graph (Facebook, Discord, WhatsApp, etc.) -->
     <meta property="og:title" content="Cuatro en Raya — Humano vs. IA">
     <meta property="og:description" content="Juega al clásico Cuatro en Raya contra una inteligencia artificial.">
-    <meta property="og:image" content="https://www.defectosespeciales.com/portfolio/exp/cuatroenraya/4xrayarrss.png">
+    <meta property="og:image" content="https://defectosespeciales.github.io/cuatroenraya/4xrayarrss.png">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="es_ES">
 
@@ -19,7 +19,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Cuatro en Raya — Humano vs. IA">
     <meta name="twitter:description" content="Juega al clásico Cuatro en Raya contra una inteligencia artificial.">
-    <meta name="twitter:image" content="https://www.defectosespeciales.com/portfolio/exp/cuatroenraya/4xrayarrss.png">
+    <meta name="twitter:image" content="https://defectosespeciales.github.io/cuatroenraya/4xrayarrss.png">
 
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap');
@@ -454,19 +454,7 @@
                 this.difficulty = 4;
                 this.winningCells = [];
                 this.starter = 1;
-                this.TOKEN = null;
-                this.loadToken();                
                 this.init();
-            }
-
-            async loadToken() {
-                try {
-                    const response = await fetch('token.php');
-                    const data = await response.json();
-                    this.TOKEN = data.token;
-                } catch (e) {
-                    this.TOKEN = null;
-                }
             }
 
             init() {
@@ -504,7 +492,6 @@
                 if (this.starter === 2) {
                     setTimeout(() => this.aiMove(), 800);
                 }
-                this.loadToken();
             }
 
             clearPieces() {
@@ -827,50 +814,24 @@
                 starterText.textContent = `Comienza: ${this.starter === 1 ? 'Humano' : 'IA'}`;
             }
 
-            finPartida(resultado) {
-
-                if (!this.TOKEN) {
-                    return;
-                }
-
-                fetch('c.php', {
-                    method: 'POST',
-                    headers: {
-                        'Content-Type': 'application/json',
-                    },
-                    body: JSON.stringify({
-                        token: this.TOKEN,
-                        resultado: resultado
-                    })
-                })
-                .catch(() => {});
-            }
-
             showResult(winner) {
                 const modal = document.getElementById('result-modal');
                 const title = document.getElementById('result-title');
                 const message = document.getElementById('result-message');
                 
-                let resultado;
-                
                 if (winner === 1) {
                     title.textContent = '🎉 ¡Ganaste!';
                     message.textContent = '¡Derrotaste a la IA!';
                     title.style.color = '#ff6b6b';
-                    resultado = 'humano';
                 } else if (winner === 2) {
                     title.textContent = '🤖 ¡Ganó la IA!';
                     message.textContent = '¡Inténtalo de nuevo!';
                     title.style.color = '#ffd93d';
-                    resultado = 'maquina';
                 } else {
                     title.textContent = '🤝 ¡Empate!';
                     message.textContent = '¡Buen juego!';
                     title.style.color = '#fff';
-                    resultado = 'empate';
                 }
-                
-                this.finPartida(resultado);
                 
                 modal.classList.add('show');
             }

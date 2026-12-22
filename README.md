@@ -2,9 +2,9 @@
 
 Juega al clásico Cuatro en Raya contra una inteligencia artificial, directamente en el navegador.
 
-### [▶️ Jugar ahora](https://www.defectosespeciales.com/portfolio/exp/cuatroenraya/)
+### [▶️ Jugar ahora](https://defectosespeciales.github.io/cuatroenraya/)
 
-[![Tablero de Cuatro en Raya con fichas rojas y amarillas](4xrayarrss.png)](https://www.defectosespeciales.com/portfolio/exp/cuatroenraya/)
+[![Tablero de Cuatro en Raya con fichas rojas y amarillas](docs/4xrayarrss.png)](https://defectosespeciales.github.io/cuatroenraya/)
 
 ## Cómo se juega
 
